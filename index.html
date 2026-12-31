@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f9eee9">
+  <title>A Letter for You — 2027</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="music.css">
+  <script src="music.js" defer></script>
+</head>
+
+<body>
+
+  <div class="sparkle-layer" id="sparkleLayer" aria-hidden="true"></div>
+
+  <main>
+
+    <!-- SCREEN 1: WELCOME -->
+
+    <section class="screen welcome-screen active" id="welcomeScreen">
+
+      <div class="welcome-content">
+
+        <p class="eyebrow">✦ A NEW BEGINNING ✦</p>
+
+        <h1>Happy New Year</h1>
+
+        <div class="year">2027 <span>✧</span></div>
+
+        <p class="welcome-copy">
+          May this year bring you endless happiness,
+          beautiful moments and everything your heart wishes for.
+        </p>
+
+        <button class="primary-button" id="beginButton">
+          Let's Begin <span>→</span>
+        </button>
+
+      </div>
+
+      <div class="bottom-note">
+        A little surprise awaits you ♡
+      </div>
+
+    </section>
+
+
+    <!-- SCREEN 2: ENVELOPE -->
+
+    <section class="screen envelope-screen" id="envelopeScreen">
+
+      <div class="section-heading">
+
+        <p class="eyebrow dark-eyebrow">
+          A LITTLE SOMETHING FOR YOU
+        </p>
+
+        <h2>Made just for you</h2>
+
+        <p>I have something to tell you...</p>
+
+      </div>
+
+
+      <button
+        class="envelope-button"
+        id="openEnvelopeButton"
+        aria-label="Open your letter"
+      >
+
+        <div class="flower flower-one">✿</div>
+        <div class="flower flower-two">❀</div>
+        <div class="flower flower-three">✿</div>
+
+        <div class="envelope" id="envelope">
+
+          <div class="envelope-back"></div>
+
+          <div class="letter-peek">
+            <span>For you, Chhota Don ♡</span>
+          </div>
+
+          <div class="envelope-front"></div>
+          <div class="envelope-flap"></div>
+
+          <div class="wax-seal">♡</div>
+
+        </div>
+
+      </button>
+
+
+      <p class="envelope-caption">
+        For You, Chhota Don ❤️
+      </p>
+
+      <button class="text-button" id="openTextButton">
+        Open Your Letter <span>💌</span>
+      </button>
+
+      <p class="tiny-hint">
+        Tap the envelope to open your little surprise
+      </p>
+
+    </section>
+
+
+    <!-- SCREEN 3: LETTER -->
+
+    <section class="screen letter-screen" id="letterScreen">
+
+      <div class="letter-decoration decoration-left">✿</div>
+      <div class="letter-decoration decoration-right">❀</div>
+
+      <article class="paper">
+
+        <div class="paper-topline">
+          <span>A LETTER FOR YOU</span>
+          <span>31 · 12 · 2026</span>
+        </div>
+
+        <div class="paper-flower">✿</div>
+
+        <h2 class="letter-title">
+          Happy New Year<br>
+          Chhota Don! ❤️✨
+        </h2>
+
+        <div
+          class="letter-body"
+          id="letterBody"
+          aria-live="polite"
+        ></div>
+
+        <div class="letter-footer">
+          ✦ Written just for you ✦
+        </div>
+
+      </article>
+
+
+      <div class="letter-actions">
+
+        <button class="small-button" id="skipButton">
+          Show full letter
+        </button>
+
+        <button class="small-button secondary-button" id="replayButton">
+          Read again ↺
+        </button>
+
+      </div>
+
+      <p class="closing-line" id="closingLine">
+        Wishing you the loveliest year ahead. ♡
+      </p>
+
+    </section>
+
+  </main>
+
+  <!-- BACKGROUND MUSIC -->
+  <audio id="bgMusic" src="music.mp3" loop preload="auto"></audio>
+
+  <button type="button" class="music-toggle" id="musicToggle" aria-label="Play music" title="Play music">
+    <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+    <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+  </button>
+
+</body>
+</html>
